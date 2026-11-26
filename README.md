@@ -1,4 +1,4 @@
-## MINTS-AI
+## MINTS-AI 🍃
 
 - [SAFE-Engine](https://github.com/Dheerajsom/MINTS-Failure-Analysis) - Sensor analysis and failure evaluation for detecting degraded sensing-system results
 - [MINTS_DREAM_V2](https://github.com/Dheerajsom/MINTS_DREAM_V3) - PCB revision for the DreamLeo V1.0 board
