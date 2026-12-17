@@ -7,5 +7,4 @@
 
 - [PinHub](https://github.com/Dheerajsom/PinHub) - Searchable pinout catalog for SBCs and development boards
 - [FirmLog](https://firmlog-app.vercel.app/) - Deterministic embedded firmware log analyzer
-- [BitBench](https://bitbench-neon.vercel.app) - Firmware and embedded systems interview prep
 - [Timeout](https://github.com/Dheerajsom/Timeout) - NBA matchup simulator
